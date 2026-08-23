@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e8f3ee"/>
+  <rect x="100" y="200" width="600" height="200" rx="8" fill="#1a5e3a" opacity="0.1"/>
+  <path d="M100 250 Q200 220 300 250 Q400 280 500 250 Q600 220 700 250 L700 400 L100 400 Z" fill="#1a5e3a" opacity="0.15"/>
+  <text x="400" y="340" font-family="Inter, Arial, sans-serif" font-size="24" fill="#1a5e3a" text-anchor="middle" opacity="0.3">LAND</text>
+  <text x="400" y="470" font-family="Inter, Arial, sans-serif" font-size="16" fill="#1a5e3a" text-anchor="middle" opacity="0.6">Development Land</text>
+</svg>

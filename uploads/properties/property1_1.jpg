@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e8f3ee"/>
+  <rect x="200" y="180" width="400" height="250" rx="4" fill="#1a5e3a" opacity="0.15"/>
+  <polygon points="200,180 400,80 600,180" fill="#1a5e3a" opacity="0.25"/>
+  <rect x="340" y="280" width="120" height="150" rx="4" fill="#1a5e3a" opacity="0.3"/>
+  <rect x="240" y="220" width="80" height="80" rx="4" fill="#1a5e3a" opacity="0.2"/>
+  <rect x="480" y="220" width="80" height="80" rx="4" fill="#1a5e3a" opacity="0.2"/>
+  <text x="400" y="470" font-family="Inter, Arial, sans-serif" font-size="16" fill="#1a5e3a" text-anchor="middle" opacity="0.6">Property Image 1</text>
+</svg>

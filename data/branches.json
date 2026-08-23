@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Flint Office",
+    "address": "52 Church Street, Flint, CH6 5AE",
+    "phone": "+44 1352 762300",
+    "email": "flint@reidandmcgladepropertygroup.co.uk",
+    "hours": {
+      "monday": "9:00 AM - 5:30 PM",
+      "tuesday": "9:00 AM - 5:30 PM",
+      "wednesday": "9:00 AM - 5:30 PM",
+      "thursday": "9:00 AM - 5:30 PM",
+      "friday": "9:00 AM - 5:30 PM",
+      "saturday": "9:00 AM - 2:00 PM",
+      "sunday": "Closed"
+    },
+    "latitude": 53.248,
+    "longitude": -3.135,
+    "team": [
+      {
+        "name": "Jordan Reid",
+        "role": "Director",
+        "phone": "+44 1352 762300",
+        "email": "jordan@reidandmcgladepropertygroup.co.uk",
+        "specialties": ["Residential Sales", "Land", "New Homes"]
+      },
+      {
+        "name": "Partner McGlade",
+        "role": "Director",
+        "phone": "+44 1352 762300",
+        "email": "partner@reidandmcgladepropertygroup.co.uk",
+        "specialties": ["Lettings", "Property Management", "Landlord Services"]
+      }
+    ]
+  }
+]

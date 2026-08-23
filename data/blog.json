@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "First-Time Buyer Tips for North Wales",
+    "slug": "first-time-buyer-tips-north-wales",
+    "excerpt": "Buying your first home is exciting but can feel overwhelming. Here are our top tips for first-time buyers in North Wales.",
+    "content": "<p>Buying your first home is one of the biggest milestones in life. In North Wales, the property market offers excellent value compared to the rest of the UK, with charming villages, coastal towns, and countryside properties all within reach.</p><p>Here are our top tips:</p><ul><li><strong>Get your mortgage in principle first</strong> – this shows sellers you're serious.</li><li><strong>Factor in stamp duty</strong> – first-time buyers benefit from relief up to £300,000.</li><li><strong>Don't skip the survey</strong> – it could save you thousands.</li><li><strong>Think about transport links</strong> – commuter access matters for resale value.</li></ul>",
+    "author": "Reid & McGlade Team",
+    "date": "2026-08-10",
+    "image": "blog1.jpg",
+    "category": "Buyer Guides"
+  },
+  {
+    "id": 2,
+    "title": "How to Prepare Your Home for Sale",
+    "slug": "prepare-home-for-sale",
+    "excerpt": "Simple steps to make your property stand out and achieve the best price.",
+    "content": "<p>First impressions matter. When potential buyers walk through your door, they're already forming an opinion. Here's how to make sure it's a positive one.</p><ul><li>Declutter every room</li><li>Fix minor repairs – leaking taps, cracked tiles</li><li>Give rooms a fresh coat of neutral paint</li><li>Enhance kerb appeal with a tidy garden</li><li>Deep clean carpets and windows</li></ul>",
+    "author": "Reid & McGlade Team",
+    "date": "2026-08-05",
+    "image": "blog2.jpg",
+    "category": "Seller Guides"
+  },
+  {
+    "id": 3,
+    "title": "Understanding the Local Property Market – Summer 2026",
+    "slug": "local-market-summer-2026",
+    "excerpt": "A look at property prices, demand, and trends across Flintshire and surrounding areas.",
+    "content": "<p>The North Wales property market continues to show resilience into the summer of 2026. Demand for family homes in Flintshire remains strong, particularly in areas like Flint, Holywell, and Mold.</p><p>Key trends:</p><ul><li>Average house prices up 3.2% year-on-year</li><li>Demand for 3-4 bed family homes outstripping supply</li><li>Renewable energy features increasingly valued by buyers</li><li>Flats and apartments seeing stable rental yields</li></ul>",
+    "author": "Reid & McGlade Team",
+    "date": "2026-07-28",
+    "image": "blog3.jpg",
+    "category": "Market Updates"
+  }
+]

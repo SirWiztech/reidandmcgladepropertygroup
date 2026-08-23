@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "text": "Reid & McGlade made our house move completely stress-free. Their knowledge of the local market is second to none, and they kept us informed every step of the way.",
+    "author": "Sarah & David T.",
+    "date": "2026-07-15",
+    "rating": 5,
+    "avatar": "avatar1.jpg"
+  },
+  {
+    "id": 2,
+    "text": "Sold our property in under two weeks at above asking price. Incredible service from a genuinely professional team.",
+    "author": "Mark J.",
+    "date": "2026-06-20",
+    "rating": 5,
+    "avatar": "avatar2.jpg"
+  },
+  {
+    "id": 3,
+    "text": "As first-time buyers, we had so many questions. The team were patient, helpful, and made the whole process feel easy. Highly recommended!",
+    "author": "Emily R.",
+    "date": "2026-05-10",
+    "rating": 5,
+    "avatar": "avatar3.jpg"
+  }
+]
