@@ -24,8 +24,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body style="background: var(--green-800); min-height: 100vh; display: flex; align-items: center; justify-content: center;">
     <div style="background: white; padding: 48px; border-radius: 16px; box-shadow: var(--shadow-xl); max-width: 400px; width: 100%; margin: 20px;">
         <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="font-size: 1.5rem; margin-bottom: 8px;">Reid &amp; McGlade</h1>
-            <p style="color: var(--gray-500);">Admin Login</p>
+            <img src="/images/logo.jpg" alt="Reid & McGlade" style="height: 64px; width: auto; border-radius: 8px; margin: 0 auto 16px;">
+            <h1 style="font-size: 1.25rem; margin-bottom: 4px;">Reid &amp; McGlade</h1>
+            <p style="color: var(--gray-500); font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;">Admin Login</p>
         </div>
         
         <?php if (isset($error)): ?>

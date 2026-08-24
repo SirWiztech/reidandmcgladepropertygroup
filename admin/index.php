@@ -19,25 +19,11 @@ $blogPosts = getBlogPosts();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard - <?= SITE_NAME ?></title>
     <link rel="stylesheet" href="/css/style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
 <body>
     <div class="admin-layout">
-        <aside class="admin-sidebar">
-            <div style="margin-bottom: 40px;">
-                <h3 style="color: white; font-size: 1.25rem; margin-bottom: 4px;">Reid &amp; McGlade</h3>
-                <span style="color: var(--green-300); font-size: 0.8rem;">Admin Panel</span>
-            </div>
-            <nav>
-                <ul style="list-style: none;">
-                    <li style="margin-bottom: 8px;"><a href="index.php" style="color: white; display: block; padding: 12px 16px; background: rgba(255,255,255,0.1); border-radius: 8px;">Dashboard</a></li>
-                    <li style="margin-bottom: 8px;"><a href="add-property.php" style="color: var(--green-200); display: block; padding: 12px 16px;">Add Property</a></li>
-                    <li style="margin-bottom: 8px;"><a href="manage-leads.php" style="color: var(--green-200); display: block; padding: 12px 16px;">View Leads</a></li>
-                    <li style="margin-bottom: 8px;"><a href="manage-blog.php" style="color: var(--green-200); display: block; padding: 12px 16px;">Manage Blog</a></li>
-                    <li style="margin-bottom: 8px;"><a href="/" style="color: var(--green-200); display: block; padding: 12px 16px;">View Site</a></li>
-                    <li style="margin-top: 30px;"><a href="logout.php" style="color: var(--green-400); display: block; padding: 12px 16px;">Logout</a></li>
-                </ul>
-            </nav>
-        </aside>
+        <?php require_once 'includes/sidebar.php'; ?>
         
         <main class="admin-content">
             <h1 style="margin-bottom: 30px;">Dashboard</h1>

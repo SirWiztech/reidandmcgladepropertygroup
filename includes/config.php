@@ -7,7 +7,7 @@ define('SITE_TAGLINE', 'Turning your property goals into reality');
 define('SITE_PHONE', '+44 1352 762300');
 define('SITE_EMAIL', 'info@reidandmcgladepropertygroup.co.uk');
 define('ADMIN_EMAIL', 'admin@reidandmcgladepropertygroup.co.uk');
-define('ADMIN_PASSWORD_HASH', password_hash('your-secure-password', PASSWORD_DEFAULT));
+define('ADMIN_PASSWORD_HASH', password_hash('reidandmcgladepropertygroup', PASSWORD_DEFAULT));
 
 // Address
 define('SITE_ADDRESS', '52 Church Street, Flint, CH6 5AE');

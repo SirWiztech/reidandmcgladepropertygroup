@@ -187,7 +187,7 @@ $blogPosts = getBlogPosts(3);
 <!-- About Us Section -->
 <section class="section">
     <div class="container">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+        <div class="about-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
             <div class="anim-slide-left">
                 <p style="font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--green-600); margin-bottom: 12px;"><i class='bx bx-buildings'></i> About Us</p>
                 <h2 style="margin-bottom: 20px;">Your Local Property Experts Since Day One</h2>
@@ -368,7 +368,7 @@ $blogPosts = getBlogPosts(3);
 
 <!-- CTA Section with Image -->
 <section class="section" style="padding: 0;">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; min-height: 400px;">
+    <div class="cta-grid" style="display: grid; grid-template-columns: 1fr 1fr; min-height: 400px;">
         <div class="anim-slide-left" style="background: linear-gradient(135deg, var(--green-800) 0%, var(--green-900) 100%); display: flex; align-items: center; padding: 60px;">
             <div>
                 <h2 style="color: white; margin-bottom: 16px; font-size: 2.2rem;"><i class='bx bx-phone-call' style="margin-right:8px;"></i>Ready to Get Started?</h2>

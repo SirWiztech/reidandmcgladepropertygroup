@@ -248,10 +248,8 @@
                 <a href="/contact.php" class="btn btn-secondary btn-outline">Contact</a>
             </div>
 
-            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Open menu">
+                <i class='bx bx-menu'></i>
             </button>
         </div>
     </div>
